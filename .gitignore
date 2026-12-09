@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw and participant-level data are never committed (obtain each dataset from its source)
+data/
+*.npz
+*.parquet
+*.xlsx
+*.h5
+*.mat
+*.pt
+*.pth
