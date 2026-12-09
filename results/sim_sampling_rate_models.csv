@@ -1,0 +1,25 @@
+condition,target,model,R2,MAE
+500 Hz,cfPWV,ridge,0.903,0.44
+500 Hz,cfPWV,gboost,0.991,0.137
+500 Hz,age,ridge,0.85,5.178
+500 Hz,age,gboost,0.969,2.208
+100 Hz,cfPWV,ridge,0.876,0.515
+100 Hz,cfPWV,gboost,0.986,0.179
+100 Hz,age,ridge,0.832,5.57
+100 Hz,age,gboost,0.973,1.874
+30 Hz,cfPWV,ridge,0.701,0.814
+30 Hz,cfPWV,gboost,0.961,0.268
+30 Hz,age,ridge,0.627,8.321
+30 Hz,age,gboost,0.953,2.152
+"500 Hz, 30 dB SNR",cfPWV,ridge,0.813,0.637
+"500 Hz, 30 dB SNR",cfPWV,gboost,0.975,0.227
+"500 Hz, 30 dB SNR",age,ridge,0.757,6.622
+"500 Hz, 30 dB SNR",age,gboost,0.937,3.121
+"100 Hz, 30 dB SNR",cfPWV,ridge,0.837,0.624
+"100 Hz, 30 dB SNR",cfPWV,gboost,0.974,0.234
+"100 Hz, 30 dB SNR",age,ridge,0.783,6.372
+"100 Hz, 30 dB SNR",age,gboost,0.953,2.39
+"30 Hz, 30 dB SNR",cfPWV,ridge,0.696,0.826
+"30 Hz, 30 dB SNR",cfPWV,gboost,0.957,0.283
+"30 Hz, 30 dB SNR",age,ridge,0.621,8.398
+"30 Hz, 30 dB SNR",age,gboost,0.946,2.32

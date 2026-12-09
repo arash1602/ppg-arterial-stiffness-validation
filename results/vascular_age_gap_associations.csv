@@ -1,0 +1,57 @@
+features,learner,cohort,variant,outcome,n,n_events,gap_sd,est,lo,hi,p_le0,definition
+morphology + HR,ridge,MCD-rPPG,within-cohort CV,SBP (mmHg per SD gap),600,,8.118626992424542,-1.0249881677345005,-3.010989521647509,0.6579683504874406,0.887,
+morphology + HR,ridge,MCD-rPPG,within-cohort CV,hypertension (OR per SD gap),600,61.0,8.118626992424542,0.9934874629533295,0.5905968701147308,1.4315152774955178,0.534,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology + HR,ridge,PPG-BP,within-cohort CV,SBP (mmHg per SD gap),218,,13.857498706135262,3.8014809909172183,-0.2319194038424449,8.344570817817788,0.032,
+morphology + HR,ridge,PPG-BP,within-cohort CV,hypertension (OR per SD gap),218,54.0,13.857498706135262,1.6004670934180243,0.8338813884046736,3.363538440198392,0.078,stage 1-2 hypertension (dataset label)
+morphology + HR,ridge,VitalDB,within-cohort CV,SBP (mmHg per SD gap),186,,12.257751555280837,-0.9043578430858368,-10.78009615136679,10.01548933875892,0.5765,
+morphology + HR,ridge,VitalDB,within-cohort CV,hypertension (OR per SD gap),357,111.0,12.72011958394451,1.5176901793012318,0.8078875954564317,3.0591547259027787,0.09,pre-operative diagnosis of hypertension
+morphology + HR,ridge,MCD-rPPG,trained on other cohorts,SBP (mmHg per SD gap),600,,10.104498322289553,-1.0173935849885876,-3.007393066863774,0.8225999665487058,0.8595,
+morphology + HR,ridge,MCD-rPPG,trained on other cohorts,hypertension (OR per SD gap),600,61.0,10.104498322289553,0.7974018074733978,0.33303301032167093,1.3395854767105513,0.7655,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology + HR,ridge,PPG-BP,trained on other cohorts,SBP (mmHg per SD gap),218,,15.061821554796023,4.083876587140235,-1.486874097813284,9.582176907530242,0.082,
+morphology + HR,ridge,PPG-BP,trained on other cohorts,hypertension (OR per SD gap),218,54.0,15.061821554796023,2.3362922126245445,1.186715502852253,5.712344628710624,0.007,stage 1-2 hypertension (dataset label)
+morphology + HR,ridge,VitalDB,trained on other cohorts,SBP (mmHg per SD gap),186,,12.958294083062578,-1.0527933770266227,-8.447101224457013,5.532840216032781,0.6215,
+morphology + HR,ridge,VitalDB,trained on other cohorts,hypertension (OR per SD gap),357,111.0,13.009766023381008,1.2630840059875847,0.7526366007911389,2.0394529813802023,0.1745,pre-operative diagnosis of hypertension
+morphology + HR,xgboost,MCD-rPPG,within-cohort CV,SBP (mmHg per SD gap),600,,6.816353580813155,-0.1740772123635188,-1.5475303009491945,1.265192910749451,0.567,
+morphology + HR,xgboost,MCD-rPPG,within-cohort CV,hypertension (OR per SD gap),600,61.0,6.816353580813155,0.9120276174846236,0.6602941631776785,1.187847350579605,0.758,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology + HR,xgboost,PPG-BP,within-cohort CV,SBP (mmHg per SD gap),218,,13.360133455479973,3.237582120092529,-0.19647228342116543,6.663261557587203,0.032,
+morphology + HR,xgboost,PPG-BP,within-cohort CV,hypertension (OR per SD gap),218,54.0,13.360133455479973,1.4611705850207537,0.8058124976065713,3.1572825777011513,0.119,stage 1-2 hypertension (dataset label)
+morphology + HR,xgboost,VitalDB,within-cohort CV,SBP (mmHg per SD gap),186,,11.552050774293027,3.656826616919078,-1.4021225320121469,8.923494844909236,0.083,
+morphology + HR,xgboost,VitalDB,within-cohort CV,hypertension (OR per SD gap),357,111.0,11.820796900135297,1.3722702628301997,0.8578778734520401,2.2442606927949793,0.0985,pre-operative diagnosis of hypertension
+morphology + HR,xgboost,MCD-rPPG,trained on other cohorts,SBP (mmHg per SD gap),600,,13.065840069475486,-2.083838504043571,-3.5470863156886603,-0.6362596712347143,0.997,
+morphology + HR,xgboost,MCD-rPPG,trained on other cohorts,hypertension (OR per SD gap),600,61.0,13.065840069475486,0.5939719320457979,0.41595335199650985,0.8653998047646242,0.9945,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology + HR,xgboost,PPG-BP,trained on other cohorts,SBP (mmHg per SD gap),218,,17.88557030164804,1.9269034672971104,-1.0874514632887846,4.7068769927494305,0.1015,
+morphology + HR,xgboost,PPG-BP,trained on other cohorts,hypertension (OR per SD gap),218,54.0,17.88557030164804,1.4814170519217205,0.9175635496201293,2.7826847418344665,0.053,stage 1-2 hypertension (dataset label)
+morphology + HR,xgboost,VitalDB,trained on other cohorts,SBP (mmHg per SD gap),186,,16.013930185705288,-0.023640509237426777,-3.568228808641475,3.8026772502598596,0.497,
+morphology + HR,xgboost,VitalDB,trained on other cohorts,hypertension (OR per SD gap),357,111.0,16.2871750590786,1.2501209026080213,0.9192046812288277,1.7170257463552971,0.0745,pre-operative diagnosis of hypertension
+morphology only,ridge,MCD-rPPG,within-cohort CV,SBP (mmHg per SD gap),600,,8.398777893582116,-1.2871988360572462,-3.5859116849548163,0.5600153519221162,0.914,
+morphology only,ridge,MCD-rPPG,within-cohort CV,hypertension (OR per SD gap),600,61.0,8.398777893582116,0.9590608310563145,0.45032598926525785,1.4527072243171573,0.596,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology only,ridge,PPG-BP,within-cohort CV,SBP (mmHg per SD gap),218,,13.850517071067346,3.2477760168620913,-0.7793167105136606,7.480319533858995,0.055,
+morphology only,ridge,PPG-BP,within-cohort CV,hypertension (OR per SD gap),218,54.0,13.850517071067346,1.4766597909442762,0.7921230863446769,3.121367254520613,0.0965,stage 1-2 hypertension (dataset label)
+morphology only,ridge,VitalDB,within-cohort CV,SBP (mmHg per SD gap),186,,12.252928139400671,-1.0973645973008912,-10.919943666595886,8.618682402910842,0.5945,
+morphology only,ridge,VitalDB,within-cohort CV,hypertension (OR per SD gap),357,111.0,12.674496426989155,1.5346014776377046,0.8375031006027647,3.2769205818300287,0.0905,pre-operative diagnosis of hypertension
+morphology only,ridge,MCD-rPPG,trained on other cohorts,SBP (mmHg per SD gap),600,,10.088875019917971,-1.0143619163982773,-2.971508041509863,0.8194461345132861,0.8695,
+morphology only,ridge,MCD-rPPG,trained on other cohorts,hypertension (OR per SD gap),600,61.0,10.088875019917971,0.7982849151045082,0.35240056294769195,1.3835727507384645,0.772,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology only,ridge,PPG-BP,trained on other cohorts,SBP (mmHg per SD gap),218,,14.644636606028802,6.069513137143942,-1.9282459117446658,13.441061863419915,0.0655,
+morphology only,ridge,PPG-BP,trained on other cohorts,hypertension (OR per SD gap),218,54.0,14.644636606028802,3.3935940817920343,1.1983892019191855,11.425970213257505,0.0115,stage 1-2 hypertension (dataset label)
+morphology only,ridge,VitalDB,trained on other cohorts,SBP (mmHg per SD gap),186,,12.957916926958577,-1.049691730935968,-7.7297986288520795,6.1561223600459645,0.6345,
+morphology only,ridge,VitalDB,trained on other cohorts,hypertension (OR per SD gap),357,111.0,13.009358722584196,1.263304818480591,0.7478763874141653,2.0149717321509697,0.1765,pre-operative diagnosis of hypertension
+morphology only,xgboost,MCD-rPPG,within-cohort CV,SBP (mmHg per SD gap),600,,6.850885544400527,-0.20113346458525339,-1.656765841705712,1.428572774176086,0.5885,
+morphology only,xgboost,MCD-rPPG,within-cohort CV,hypertension (OR per SD gap),600,61.0,6.850885544400527,0.910134709503105,0.6553786903869342,1.2084300865573092,0.7425,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology only,xgboost,PPG-BP,within-cohort CV,SBP (mmHg per SD gap),218,,13.158385737543629,2.743304302286664,-0.5471199831484175,6.116521431409053,0.053,
+morphology only,xgboost,PPG-BP,within-cohort CV,hypertension (OR per SD gap),218,54.0,13.158385737543629,1.4234623449522819,0.7387078770538533,2.9121309033326166,0.137,stage 1-2 hypertension (dataset label)
+morphology only,xgboost,VitalDB,within-cohort CV,SBP (mmHg per SD gap),186,,11.33878024783276,3.6155958066053686,-1.7015803908134035,8.473553718588873,0.0915,
+morphology only,xgboost,VitalDB,within-cohort CV,hypertension (OR per SD gap),357,111.0,11.638573887396484,1.4907724223617809,0.9367687170634565,2.446381084498776,0.042,pre-operative diagnosis of hypertension
+morphology only,xgboost,MCD-rPPG,trained on other cohorts,SBP (mmHg per SD gap),600,,13.061532939955057,-2.188149742209439,-3.6590591736326123,-0.7444203112079147,1.0,
+morphology only,xgboost,MCD-rPPG,trained on other cohorts,hypertension (OR per SD gap),600,61.0,13.061532939955057,0.5940112937831215,0.41679376501060755,0.9167849153840636,0.988,SBP >= 140 or DBP >= 90 mmHg at the visit
+morphology only,xgboost,PPG-BP,trained on other cohorts,SBP (mmHg per SD gap),218,,17.75566290386279,2.2015749078028106,-0.792357430403013,4.961267715795056,0.077,
+morphology only,xgboost,PPG-BP,trained on other cohorts,hypertension (OR per SD gap),218,54.0,17.75566290386279,1.5325702338180658,0.9732968014717212,2.8947595678354676,0.0355,stage 1-2 hypertension (dataset label)
+morphology only,xgboost,VitalDB,trained on other cohorts,SBP (mmHg per SD gap),186,,15.984729959097074,-0.474504147596706,-4.0272617946797515,3.4329382941713305,0.5865,
+morphology only,xgboost,VitalDB,trained on other cohorts,hypertension (OR per SD gap),357,111.0,16.263658671150935,1.1874574191560137,0.8775092750144081,1.6077994017240582,0.131,pre-operative diagnosis of hypertension
+morphology + HR,ridge,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age",214,,14.137587071275073,-0.14742340614385893,-0.3894191787809257,0.14205181252654298,0.845,
+morphology + HR,ridge,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age, sex, BMI",214,,14.137587071275073,0.01036003747517187,-0.2560819748136094,0.3026613593791463,0.4495,
+morphology + HR,xgboost,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age",214,,13.813999621048604,0.014124221291036444,-0.18569906809724968,0.2096382909664283,0.4615,
+morphology + HR,xgboost,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age, sex, BMI",214,,13.813999621048604,0.12675072166864038,-0.05054097626465966,0.3215343178450436,0.077,
+morphology only,ridge,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age",214,,13.752733271404468,0.045801553622275455,-0.1933202360108233,0.313211776385692,0.379,
+morphology only,ridge,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age, sex, BMI",214,,13.752733271404468,0.22230383234972445,-0.0009556379913286436,0.4893608269783082,0.026,
+morphology only,xgboost,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age",214,,13.96654217436497,-0.02628030160784113,-0.2133802475226925,0.15360077031653077,0.6185,
+morphology only,xgboost,Hefei (wrist),within-cohort CV,"cfPWV (m/s per SD gap), adj. age, sex, BMI",214,,13.96654217436497,0.10447054155281386,-0.07337884613273586,0.28152180983486935,0.114,

@@ -1,0 +1,5 @@
+model,n,bias,loa_lo,loa_hi,within_1ms,mae,slope,slope_lo,slope_hi
+ridge|demographics,214,0.002,-2.472,2.475,0.645,0.95,-0.53,-0.664,-0.384
+ridge|demographics + PPG,214,-0.002,-2.483,2.478,0.678,0.931,-0.539,-0.671,-0.393
+xgboost|demographics,214,0.011,-2.444,2.465,0.668,0.909,-0.457,-0.585,-0.312
+xgboost|demographics + PPG,214,0.002,-2.432,2.435,0.659,0.914,-0.554,-0.68,-0.41

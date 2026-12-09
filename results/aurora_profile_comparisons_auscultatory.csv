@@ -1,0 +1,6 @@
+protocol,comparison,r,lo,hi,n
+auscultatory,pressure vs optical (Aurora),-0.02,-0.19,0.161,662
+auscultatory,Aurora pressure vs PWDB radial pressure,0.084,-0.022,0.182,662
+auscultatory,Aurora optical vs PWDB radial PPG,-0.761,-0.836,-0.643,662
+auscultatory,Aurora pressure vs real finger PPG,0.947,0.903,0.97,662
+auscultatory,Aurora optical vs real finger PPG,0.212,0.046,0.371,662

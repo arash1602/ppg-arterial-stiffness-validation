@@ -1,0 +1,22 @@
+MAE,R2,experiment,model,n,r,seed,subset
+2.87,0.946,E0 sim->sim,cnn_bilstm_attn,34992,0.973,0,sim
+39.72,-13.554,E2 sim->real,cnn_bilstm_attn,1199,0.042,0,all
+18.4,-1.289,E2 sim->real,cnn_bilstm_attn,100,-0.068,0,age 25-75
+3.06,0.632,E1 real->real,cnn_bilstm_attn,1199,0.801,0,all
+13.66,-0.214,E1 real->real,cnn_bilstm_attn,100,0.656,0,age 25-75
+3.12,0.658,E3 sim-pretrain->real,cnn_bilstm_attn,1199,0.813,0,all
+12.77,-0.078,E3 sim-pretrain->real,cnn_bilstm_attn,100,0.657,0,age 25-75
+3.74,0.91,E0 sim->sim,cnn_bilstm_attn,34992,0.954,1,sim
+42.81,-15.573,E2 sim->real,cnn_bilstm_attn,1199,-0.148,1,all
+19.25,-1.431,E2 sim->real,cnn_bilstm_attn,100,-0.267,1,age 25-75
+2.97,0.671,E1 real->real,cnn_bilstm_attn,1199,0.829,1,all
+12.03,-0.03,E1 real->real,cnn_bilstm_attn,100,0.727,1,age 25-75
+3.18,0.62,E3 sim-pretrain->real,cnn_bilstm_attn,1199,0.795,1,all
+13.18,-0.178,E3 sim-pretrain->real,cnn_bilstm_attn,100,0.708,1,age 25-75
+3.21,0.935,E0 sim->sim,cnn_bilstm_attn,34992,0.967,2,sim
+45.11,-17.305,E2 sim->real,cnn_bilstm_attn,1199,-0.211,2,all
+20.21,-1.75,E2 sim->real,cnn_bilstm_attn,100,-0.379,2,age 25-75
+3.05,0.613,E1 real->real,cnn_bilstm_attn,1199,0.805,2,all
+14.71,-0.34,E1 real->real,cnn_bilstm_attn,100,0.686,2,age 25-75
+3.42,0.517,E3 sim-pretrain->real,cnn_bilstm_attn,1199,0.742,2,all
+16.14,-0.556,E3 sim-pretrain->real,cnn_bilstm_attn,100,0.619,2,age 25-75

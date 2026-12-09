@@ -1,0 +1,124 @@
+spec,cohort,feature,r,n,n_participants
+"unadjusted, all ages",PWDB,ct,-0.05599021037476828,4374,4374
+"unadjusted, all ages",PWDB,ctr,-0.03273338592709329,4374,4374
+"unadjusted, all ages",PWDB,k,0.46005681523807224,4374,4374
+"unadjusted, all ages",PWDB,mtt,0.07568215907691143,4374,4374
+"unadjusted, all ages",PWDB,max_upslope,0.46564752772236356,4374,4374
+"unadjusted, all ages",PWDB,b/a,0.02276964448522772,4374,4374
+"unadjusted, all ages",PWDB,t_b,-0.7103848144897096,4374,4374
+"unadjusted, all ages",PWDB,c/a,-0.2216615548944119,4374,4374
+"unadjusted, all ages",PWDB,t_c,-0.6194600441154703,4374,4374
+"unadjusted, all ages",MCD-rPPG,ct,0.5191316136125737,1199,600
+"unadjusted, all ages",MCD-rPPG,ctr,0.25658434739517366,1199,600
+"unadjusted, all ages",MCD-rPPG,k,-0.006296504032593006,1199,600
+"unadjusted, all ages",MCD-rPPG,mtt,0.37436079896618996,1199,600
+"unadjusted, all ages",MCD-rPPG,max_upslope,-0.5084879635512445,1199,600
+"unadjusted, all ages",MCD-rPPG,b/a,0.3913971322201684,1199,600
+"unadjusted, all ages",MCD-rPPG,t_b,0.2695248748035935,1199,600
+"unadjusted, all ages",MCD-rPPG,c/a,-0.34058084107783254,1198,600
+"unadjusted, all ages",MCD-rPPG,t_c,-0.12295920877955253,1198,600
+"unadjusted, all ages",PPG-BP,ct,0.3969624020675448,218,218
+"unadjusted, all ages",PPG-BP,ctr,0.3130847211078394,218,218
+"unadjusted, all ages",PPG-BP,k,0.17355769991934958,218,218
+"unadjusted, all ages",PPG-BP,mtt,0.1264610592723711,218,218
+"unadjusted, all ages",PPG-BP,max_upslope,-0.39113028059390403,218,218
+"unadjusted, all ages",PPG-BP,b/a,0.2765605805979162,218,218
+"unadjusted, all ages",PPG-BP,t_b,-0.22840459333320026,218,218
+"unadjusted, all ages",PPG-BP,c/a,-0.26891235576334394,218,218
+"unadjusted, all ages",PPG-BP,t_c,-0.06911813312317545,218,218
+"unadjusted, all ages",VitalDB,ct,0.21412449516449752,357,357
+"unadjusted, all ages",VitalDB,ctr,0.1842829148202614,357,357
+"unadjusted, all ages",VitalDB,k,0.10763671710650086,357,357
+"unadjusted, all ages",VitalDB,mtt,0.10151703493485355,357,357
+"unadjusted, all ages",VitalDB,max_upslope,-0.3686591910547593,357,357
+"unadjusted, all ages",VitalDB,b/a,0.17643542108597693,354,357
+"unadjusted, all ages",VitalDB,t_b,0.16452863228537565,354,357
+"unadjusted, all ages",VitalDB,c/a,-0.29961794538285885,334,357
+"unadjusted, all ages",VitalDB,t_c,0.10591952745948777,334,357
+"unadjusted, all ages",NUS,ctr,0.635173834575468,170,170
+"unadjusted, all ages",NUS,k,0.2338419314273745,170,170
+"unadjusted, all ages",NUS,max_upslope,-0.45540420097453754,170,170
+"unadjusted, all ages",NUS,b/a,0.6917450360865935,170,170
+"unadjusted, all ages",NUS,c/a,-0.5058548912272276,170,170
+"25-68 y, adj. HR + sex",PWDB,ct,-0.04816368756215575,3645,3645
+"25-68 y, adj. HR + sex",PWDB,ctr,-0.048606468558323415,3645,3645
+"25-68 y, adj. HR + sex",PWDB,k,0.520859747141175,3645,3645
+"25-68 y, adj. HR + sex",PWDB,mtt,0.17193502579632458,3645,3645
+"25-68 y, adj. HR + sex",PWDB,max_upslope,0.5437196116320199,3645,3645
+"25-68 y, adj. HR + sex",PWDB,b/a,0.06429381319775561,3645,3645
+"25-68 y, adj. HR + sex",PWDB,t_b,-0.6342237450981381,3645,3645
+"25-68 y, adj. HR + sex",PWDB,c/a,-0.2137832479598194,3645,3645
+"25-68 y, adj. HR + sex",PWDB,t_c,-0.5578013021582848,3645,3645
+"25-68 y, adj. HR + sex",MCD-rPPG,ct,0.6373179608761551,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,ctr,0.6536187750800418,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,k,0.15687703385820725,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,mtt,0.2671570690603859,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,max_upslope,-0.6453816061156137,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,b/a,0.5552295455292253,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,t_b,0.2979124385502632,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,c/a,-0.41841301254796004,90,45
+"25-68 y, adj. HR + sex",MCD-rPPG,t_c,-0.02853942290211675,90,45
+"25-68 y, adj. HR + sex",PPG-BP,ct,0.34042248914659573,158,158
+"25-68 y, adj. HR + sex",PPG-BP,ctr,0.26388365734844027,158,158
+"25-68 y, adj. HR + sex",PPG-BP,k,0.04418820860014002,158,158
+"25-68 y, adj. HR + sex",PPG-BP,mtt,0.04102957069558481,158,158
+"25-68 y, adj. HR + sex",PPG-BP,max_upslope,-0.3090199924526356,158,158
+"25-68 y, adj. HR + sex",PPG-BP,b/a,0.2586221394183976,158,158
+"25-68 y, adj. HR + sex",PPG-BP,t_b,-0.2048714374487891,158,158
+"25-68 y, adj. HR + sex",PPG-BP,c/a,-0.1443160068766882,158,158
+"25-68 y, adj. HR + sex",PPG-BP,t_c,-0.02614786875085581,158,158
+"25-68 y, adj. HR + sex",VitalDB,ct,0.1071093301769303,253,253
+"25-68 y, adj. HR + sex",VitalDB,ctr,0.13893854577692613,253,253
+"25-68 y, adj. HR + sex",VitalDB,k,0.12192745221879282,253,253
+"25-68 y, adj. HR + sex",VitalDB,mtt,0.015910909662515887,253,253
+"25-68 y, adj. HR + sex",VitalDB,max_upslope,-0.23644834130256118,253,253
+"25-68 y, adj. HR + sex",VitalDB,b/a,0.15396989567771466,250,253
+"25-68 y, adj. HR + sex",VitalDB,t_b,0.048227600038883885,250,253
+"25-68 y, adj. HR + sex",VitalDB,c/a,-0.2857826218341124,236,253
+"25-68 y, adj. HR + sex",VitalDB,t_c,0.015857569983780833,236,253
+"25-68 y, adj. HR + sex",NUS,ctr,0.5968984980860988,110,110
+"25-68 y, adj. HR + sex",NUS,k,0.24031679365762024,110,110
+"25-68 y, adj. HR + sex",NUS,max_upslope,-0.4047195628175353,110,110
+"25-68 y, adj. HR + sex",NUS,b/a,0.7318059533033228,110,110
+"25-68 y, adj. HR + sex",NUS,c/a,-0.5205236088861267,110,110
+"25-68 y, adj. HR + sex + SBP",PWDB,ct,-0.04816368756215575,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,ctr,-0.048606468558323415,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,k,0.520859747141175,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,mtt,0.17193502579632458,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,max_upslope,0.5437196116320199,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,b/a,0.06429381319775561,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,t_b,-0.6342237450981381,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,c/a,-0.2137832479598194,3645,3645
+"25-68 y, adj. HR + sex + SBP",PWDB,t_c,-0.5578013021582848,3645,3645
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,ct,0.6241324722424296,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,ctr,0.6412352141889144,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,k,0.16340243855467645,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,mtt,0.25669078346238733,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,max_upslope,-0.6325678656869262,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,b/a,0.5389729123158399,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,t_b,0.3269196956719885,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,c/a,-0.39814187168781684,90,45
+"25-68 y, adj. HR + sex + SBP",MCD-rPPG,t_c,-0.008019704090503251,90,45
+"25-68 y, adj. HR + sex + SBP",PPG-BP,ct,0.24858703638331384,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,ctr,0.15098840356707185,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,k,0.004771776933573233,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,mtt,-0.046031098009210125,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,max_upslope,-0.25291449890945594,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,b/a,0.24520122373047354,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,t_b,-0.19332790032010025,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,c/a,-0.10554125985049366,158,158
+"25-68 y, adj. HR + sex + SBP",PPG-BP,t_c,0.04009333453586037,158,158
+"25-68 y, adj. HR + sex + SBP",VitalDB,ct,0.12883319112267452,136,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,ctr,0.126735657312108,136,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,k,0.11656908839198564,136,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,mtt,0.06720410590681387,136,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,max_upslope,-0.25519962879589647,136,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,b/a,0.1041733655918025,134,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,t_b,0.1865836859612703,134,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,c/a,-0.20956464700570693,126,253
+"25-68 y, adj. HR + sex + SBP",VitalDB,t_c,0.1459365021342608,126,253
+"25-68 y, adj. HR + sex + SBP",NUS,ctr,0.5968984980860988,110,110
+"25-68 y, adj. HR + sex + SBP",NUS,k,0.24031679365762024,110,110
+"25-68 y, adj. HR + sex + SBP",NUS,max_upslope,-0.4047195628175353,110,110
+"25-68 y, adj. HR + sex + SBP",NUS,b/a,0.7318059533033228,110,110
+"25-68 y, adj. HR + sex + SBP",NUS,c/a,-0.5205236088861267,110,110

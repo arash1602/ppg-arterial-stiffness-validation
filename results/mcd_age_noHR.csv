@@ -1,0 +1,7 @@
+model,features,R2,r
+ridge,"waveform features, no HR",0.416,0.645
+ridge,waveform + HR,0.432,0.658
+ridge,HR only,0.058,0.241
+gboost,"waveform features, no HR",0.632,0.795
+gboost,waveform + HR,0.611,0.782
+gboost,HR only,0.011,0.203

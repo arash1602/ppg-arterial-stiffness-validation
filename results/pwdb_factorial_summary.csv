@@ -1,0 +1,6 @@
+model,n,R2,r_within_age_mean,r_within_age_min
+access_radial,4374,0.9914,0.9867,0.9635
+access_digital,4374,0.9939,0.9928,0.986
+sivip_1d,876,0.9897,0.9904,0.9776
+sivip_spec,876,0.9959,0.9936,0.9824
+embc_resnet18,876,0.9939,0.9924,0.9859

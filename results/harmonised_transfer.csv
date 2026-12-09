@@ -1,0 +1,6 @@
+analysis,harmonised,p,lowpass,model,r,r_age25_75,n
+"profile agreement: r(sim feature-age r, real feature-age r) across 9 features",-0.191,0.622,-0.405,,,,
+"sim->real age, harmonised features, raw",,,,ridge,-0.254,-0.493,1199.0
+"sim->real age, harmonised features, per-domain standardised",,,,ridge,-0.191,-0.401,1199.0
+"sim->real age, harmonised features, raw",,,,xgboost,-0.104,-0.183,1199.0
+"sim->real age, harmonised features, per-domain standardised",,,,xgboost,-0.061,-0.178,1199.0

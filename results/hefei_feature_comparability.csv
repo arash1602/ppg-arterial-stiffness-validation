@@ -1,0 +1,17 @@
+feature,source,n,r,lo,hi
+ct,Hefei wrist PPG (investigators' pipeline),188,0.103,-0.047,0.253
+ctr,Hefei wrist PPG (investigators' pipeline),188,-0.026,-0.187,0.134
+k,Hefei wrist PPG (investigators' pipeline),205,-0.341,-0.633,-0.202
+mtt,Hefei wrist PPG (investigators' pipeline),201,0.189,0.056,0.315
+ct,Aurora-BP set 1 wrist PPG (our pipeline),667,-0.073,-0.144,-0.004
+ctr,Aurora-BP set 1 wrist PPG (our pipeline),667,-0.094,-0.173,-0.016
+k,Aurora-BP set 1 wrist PPG (our pipeline),667,-0.26,-0.348,-0.177
+mtt,Aurora-BP set 1 wrist PPG (our pipeline),667,0.055,-0.019,0.13
+ct,Aurora-BP set 2 wrist PPG (our pipeline),536,-0.012,-0.105,0.075
+ctr,Aurora-BP set 2 wrist PPG (our pipeline),536,-0.036,-0.123,0.046
+k,Aurora-BP set 2 wrist PPG (our pipeline),536,-0.155,-0.243,-0.067
+mtt,Aurora-BP set 2 wrist PPG (our pipeline),536,0.044,-0.05,0.146
+ct,PWDB simulated radial PPG,4374,-0.002,,
+ctr,PWDB simulated radial PPG,4374,0.006,,
+k,PWDB simulated radial PPG,4374,0.712,,
+mtt,PWDB simulated radial PPG,4374,0.027,,

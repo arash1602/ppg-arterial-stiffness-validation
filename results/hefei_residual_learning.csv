@@ -1,0 +1,9 @@
+sample,residual_learner,model,R2,MAE,RMSE,LoA,within1,dR2,lo,hi,p
+all participants ($n$ = 214),ridge,clinical,0.416,0.951,1.26,2.476,0.64,0.01,-0.045,0.066,0.717
+all participants ($n$ = 214),ridge,clinical + PPG residual,0.426,0.922,1.249,2.455,0.652,0.01,-0.045,0.066,0.717
+all participants ($n$ = 214),xgboost,clinical,0.416,0.951,1.26,2.476,0.64,-0.099,-0.207,0.01,0.075
+all participants ($n$ = 214),xgboost,clinical + PPG residual,0.317,1.049,1.363,2.676,0.581,-0.099,-0.207,0.01,0.075
+BP subset ($n$ = 63),ridge,clinical,0.447,0.842,1.207,2.384,0.732,-0.017,-0.075,0.041,0.559
+BP subset ($n$ = 63),ridge,clinical + PPG residual,0.429,0.847,1.225,2.42,0.73,-0.017,-0.075,0.041,0.559
+BP subset ($n$ = 63),xgboost,clinical,0.447,0.842,1.207,2.384,0.732,0.074,-0.175,0.322,0.559
+BP subset ($n$ = 63),xgboost,clinical + PPG residual,0.514,0.86,1.13,2.228,0.648,0.074,-0.175,0.322,0.559

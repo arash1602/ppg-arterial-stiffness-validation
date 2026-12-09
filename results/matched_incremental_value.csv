@@ -1,0 +1,5 @@
+dataset,comparison,dR2,ci_lo,ci_hi
+"in silico (PWDB, radial PPG)",adding wrist morphology to demographics,0.184,0.152,0.209
+"in silico (PWDB, radial PPG)",adding finger-toe timing to demographics (n=4200),0.244,0.206,0.28
+"in vivo (Hefei, wrist PPG)",adding wrist morphology to demographics,0.006,-0.055,0.055
+"in vivo (Hefei, wrist PPG)",adding finger-toe timing to demographics (n=106),0.073,-0.004,0.148

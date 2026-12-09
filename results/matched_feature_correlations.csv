@@ -1,0 +1,13 @@
+dataset,feature,r,partial_r_age,n
+"in silico (PWDB, radial PPG)",hr,0.005,-0.03,4374
+"in silico (PWDB, radial PPG)",ct,0.161,0.266,4374
+"in silico (PWDB, radial PPG)",ctr,0.143,0.231,4374
+"in silico (PWDB, radial PPG)",k,0.771,0.52,4374
+"in silico (PWDB, radial PPG)",mtt,0.087,0.116,4374
+"in silico (PWDB, radial PPG)",ft_dt,-0.866,-0.718,4200
+"in vivo (Hefei, wrist PPG)",hr,0.04,0.229,206
+"in vivo (Hefei, wrist PPG)",ct,0.029,-0.046,188
+"in vivo (Hefei, wrist PPG)",ctr,0.015,0.04,188
+"in vivo (Hefei, wrist PPG)",k,-0.174,0.054,205
+"in vivo (Hefei, wrist PPG)",mtt,0.217,0.128,201
+"in vivo (Hefei, wrist PPG)",ft_dt,-0.645,-0.383,106

@@ -1,0 +1,10 @@
+analysis,features,R2,n,before,after,change,p,r_change_with_dHR,r_change_with_dSBP,test_retest_r,model,r,spearman
+rigidity ridge grouped 10-fold,age+sex+bmi,0.018,,,,,,,,,,,
+rigidity ridge grouped 10-fold,age+sex+bmi+HR,0.106,,,,,,,,,,,
+rigidity ridge grouped 10-fold,age+sex+bmi+HR+morphology,0.116,,,,,,,,,,,
+rigidity ridge grouped 10-fold,morphology only (no HR),0.109,,,,,,,,,,,
+rigidity rest->exercise (all pairs),,,599.0,8.74,9.25,0.52,0.0005690980909407708,0.125,0.052,0.276,,,
+"sim->real age, per-domain standardised",,,,,,,,,,,ridge,-0.235,-0.118
+"sim->real age, per-domain standardised, age>=30 only",,,90.0,,,,,,,,ridge,-0.292,
+"sim->real age, per-domain standardised",,,,,,,,,,,gboost,-0.215,-0.108
+"sim->real age, per-domain standardised, age>=30 only",,,90.0,,,,,,,,gboost,-0.358,

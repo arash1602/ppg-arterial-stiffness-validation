@@ -1,0 +1,43 @@
+condition,model,features,R2,R2_sd,MAE
+noise-free,ridge,age,0.524,0.0,1.094
+noise-free,ridge,age+HR,0.524,0.0,1.094
+noise-free,ridge,single-site morphology,0.944,0.0,0.267
+noise-free,ridge,two-site timing,0.749,0.0,0.541
+noise-free,ridge,age+HR+morphology,0.953,0.0,0.263
+noise-free,ridge,age+HR+two-site timing,0.777,0.001,0.583
+noise-free,ridge,age+HR+morphology+timing,0.958,0.0,0.249
+noise-free,gboost,age,0.531,0.0,1.087
+noise-free,gboost,age+HR,0.529,0.0,1.088
+noise-free,gboost,single-site morphology,0.985,0.0,0.129
+noise-free,gboost,two-site timing,0.886,0.001,0.285
+noise-free,gboost,age+HR+morphology,0.993,0.0,0.114
+noise-free,gboost,age+HR+two-site timing,0.978,0.0,0.186
+noise-free,gboost,age+HR+morphology+timing,0.994,0.0,0.094
+"realistic (5 ms jitter, 30% morph noise)",ridge,age,0.524,0.0,1.094
+"realistic (5 ms jitter, 30% morph noise)",ridge,age+HR,0.524,0.0,1.094
+"realistic (5 ms jitter, 30% morph noise)",ridge,single-site morphology,0.894,0.0,0.437
+"realistic (5 ms jitter, 30% morph noise)",ridge,two-site timing,0.609,0.0,0.872
+"realistic (5 ms jitter, 30% morph noise)",ridge,age+HR+morphology,0.925,0.0,0.385
+"realistic (5 ms jitter, 30% morph noise)",ridge,age+HR+two-site timing,0.694,0.0,0.814
+"realistic (5 ms jitter, 30% morph noise)",ridge,age+HR+morphology+timing,0.927,0.0,0.38
+"realistic (5 ms jitter, 30% morph noise)",gboost,age,0.531,0.0,1.087
+"realistic (5 ms jitter, 30% morph noise)",gboost,age+HR,0.529,0.0,1.088
+"realistic (5 ms jitter, 30% morph noise)",gboost,single-site morphology,0.963,0.001,0.262
+"realistic (5 ms jitter, 30% morph noise)",gboost,two-site timing,0.671,0.001,0.812
+"realistic (5 ms jitter, 30% morph noise)",gboost,age+HR+morphology,0.978,0.0,0.221
+"realistic (5 ms jitter, 30% morph noise)",gboost,age+HR+two-site timing,0.792,0.002,0.685
+"realistic (5 ms jitter, 30% morph noise)",gboost,age+HR+morphology+timing,0.977,0.0,0.22
+"harsh (10 ms jitter, 60% morph noise)",ridge,age,0.524,0.0,1.094
+"harsh (10 ms jitter, 60% morph noise)",ridge,age+HR,0.524,0.0,1.094
+"harsh (10 ms jitter, 60% morph noise)",ridge,single-site morphology,0.841,0.0,0.58
+"harsh (10 ms jitter, 60% morph noise)",ridge,two-site timing,0.395,0.0,1.17
+"harsh (10 ms jitter, 60% morph noise)",ridge,age+HR+morphology,0.901,0.0,0.466
+"harsh (10 ms jitter, 60% morph noise)",ridge,age+HR+two-site timing,0.609,0.0,0.968
+"harsh (10 ms jitter, 60% morph noise)",ridge,age+HR+morphology+timing,0.903,0.0,0.463
+"harsh (10 ms jitter, 60% morph noise)",gboost,age,0.531,0.0,1.087
+"harsh (10 ms jitter, 60% morph noise)",gboost,age+HR,0.529,0.0,1.088
+"harsh (10 ms jitter, 60% morph noise)",gboost,single-site morphology,0.922,0.0,0.408
+"harsh (10 ms jitter, 60% morph noise)",gboost,two-site timing,0.405,0.001,1.161
+"harsh (10 ms jitter, 60% morph noise)",gboost,age+HR+morphology,0.957,0.0,0.32
+"harsh (10 ms jitter, 60% morph noise)",gboost,age+HR+two-site timing,0.637,0.002,0.917
+"harsh (10 ms jitter, 60% morph noise)",gboost,age+HR+morphology+timing,0.958,0.0,0.315

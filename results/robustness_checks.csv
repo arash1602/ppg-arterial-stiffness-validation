@@ -1,0 +1,21 @@
+analysis,condition,model,features,R2
+sim noise on Li radial features,0% SD noise,ridge,Li morphology,0.652
+sim noise on Li radial features,0% SD noise,gboost,Li morphology,0.955
+sim noise on Li radial features,30% SD noise,ridge,Li morphology,0.58
+sim noise on Li radial features,30% SD noise,gboost,Li morphology,0.852
+sim noise on Li radial features,60% SD noise,ridge,Li morphology,0.477
+sim noise on Li radial features,60% SD noise,gboost,Li morphology,0.756
+sim jitter on finger-toe timing,0 ms per-site jitter,ridge,ft_dt,0.749
+sim jitter on finger-toe timing,0 ms per-site jitter,gboost,ft_dt,0.929
+sim jitter on finger-toe timing,5 ms per-site jitter,ridge,ft_dt,0.612
+sim jitter on finger-toe timing,5 ms per-site jitter,gboost,ft_dt,0.681
+sim jitter on finger-toe timing,10 ms per-site jitter,ridge,ft_dt,0.379
+sim jitter on finger-toe timing,10 ms per-site jitter,gboost,ft_dt,0.375
+Hefei ridge 10-fold x5,"all (median-imputed), n=214",ridge,age,0.373
+Hefei ridge 10-fold x5,"all (median-imputed), n=214",ridge,age+morphology,0.37
+Hefei ridge 10-fold x5,"all (median-imputed), n=214",ridge,age+sex+BMI,0.416
+Hefei ridge 10-fold x5,"all (median-imputed), n=214",ridge,age+sex+BMI+morphology,0.414
+Hefei ridge 10-fold x5,"complete cases, n=188",ridge,age,0.377
+Hefei ridge 10-fold x5,"complete cases, n=188",ridge,age+morphology,0.388
+Hefei ridge 10-fold x5,"complete cases, n=188",ridge,age+sex+BMI,0.414
+Hefei ridge 10-fold x5,"complete cases, n=188",ridge,age+sex+BMI+morphology,0.411

@@ -1,0 +1,13 @@
+source,left_out,profile_r
+Aurora-BP set 1 wrist PPG (our pipeline),ct,0.997
+Aurora-BP set 1 wrist PPG (our pipeline),ctr,0.965
+Aurora-BP set 1 wrist PPG (our pipeline),k,0.873
+Aurora-BP set 1 wrist PPG (our pipeline),mtt,0.983
+Aurora-BP set 2 wrist PPG (our pipeline),ct,1.0
+Aurora-BP set 2 wrist PPG (our pipeline),ctr,0.992
+Aurora-BP set 2 wrist PPG (our pipeline),k,0.941
+Aurora-BP set 2 wrist PPG (our pipeline),mtt,0.992
+PWDB simulated radial PPG,ct,-0.905
+PWDB simulated radial PPG,ctr,-0.983
+PWDB simulated radial PPG,k,0.613
+PWDB simulated radial PPG,mtt,-0.962

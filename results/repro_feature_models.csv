@@ -1,0 +1,16 @@
+model,kind,n,n_features,R2,R2_fold_sd,MAE,RMSE,r_age,mean_pred,sd_pred,acc,acc_sd
+access_xgb_radial,in silico CV,4374,49.0,0.9914,0.0009,0.119,0.1964,,,,,
+access_xgb_radial,real bp,1199,,,,,,0.4467,9.056,0.882,,
+access_xgb_radial,real lp,1199,,,,,,0.3897,9.4,1.075,,
+access_xgb_digital,in silico CV,4374,49.0,0.9939,0.0007,0.0991,0.1652,,,,,
+access_xgb_digital,real bp,1199,,,,,,0.4373,7.748,0.423,,
+access_xgb_digital,real lp,1199,,,,,,0.4481,7.81,0.421,,
+icrom_svm,in silico CV,4374,22.0,,,,,,,,0.987,0.0024
+icrom_svm,real bp,1199,,,,,,0.0297,45.557,7.86,,
+icrom_svm,real lp,1199,,,,,,-0.1241,51.952,8.856,,
+icrom_dt,in silico CV,4374,22.0,,,,,,,,0.7586,0.0156
+icrom_dt,real bp,1199,,,,,,-0.2671,42.078,9.01,,
+icrom_dt,real lp,1199,,,,,,-0.3471,53.471,11.287,,
+icrom_knn,in silico CV,4374,22.0,,,,,,,,0.8784,0.0049
+icrom_knn,real bp,1199,,,,,,-0.0873,62.847,7.237,,
+icrom_knn,real lp,1199,,,,,,-0.2389,68.236,6.751,,

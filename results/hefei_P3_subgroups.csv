@@ -1,0 +1,13 @@
+subgroup,n,features,MAE,r,bias
+age < 50,94,demographics,0.558,0.663,0.061
+age < 50,94,demographics + PPG,0.535,0.697,0.126
+age >= 50,120,demographics,1.256,0.223,-0.045
+age >= 50,120,demographics + PPG,1.24,0.228,-0.102
+female,113,demographics,0.977,0.672,0.009
+female,113,demographics + PPG,0.951,0.69,0.027
+male,101,demographics,0.919,0.597,-0.006
+male,101,demographics + PPG,0.908,0.58,-0.035
+no disease history,147,demographics,0.737,0.705,0.195
+no disease history,147,demographics + PPG,0.735,0.669,0.193
+disease history,67,demographics,1.416,0.232,-0.423
+disease history,67,demographics + PPG,1.361,0.326,-0.431

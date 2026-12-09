@@ -1,0 +1,8 @@
+target,baseline,model,R2_baseline,R2_ppg,R2_both,dR2,ci_lo,ci_hi,MAE_baseline,MAE_both,note
+rigidity,age+sex+bmi,ridge,0.018,0.114,0.116,0.098,0.057,0.145,2.15,1.95,
+rigidity,age+sex+bmi,gboost,-0.132,0.082,0.058,0.194,0.117,0.266,2.35,2.06,
+rigidity,age+sex+bmi+sbp+dbp,ridge,0.029,0.114,0.115,0.086,0.044,0.126,2.11,1.95,
+rigidity,age+sex+bmi+sbp+dbp,gboost,-0.143,0.082,0.052,0.194,0.11,0.272,2.39,2.07,
+age,sex+bmi,ridge,0.115,0.499,0.532,0.413,0.294,0.524,5.32,4.55,
+age,sex+bmi,gboost,-0.086,0.622,0.633,0.725,0.567,0.891,5.68,3.18,
+rigidity,demo+PPG,ridge,0.116,,0.114,-0.003,,,,,adding SI and dT(sys-dia)

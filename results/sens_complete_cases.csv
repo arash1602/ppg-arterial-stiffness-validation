@@ -1,0 +1,5 @@
+analysis,learner,baseline,n,R2_base,R2_full,dR2_pooled,dR2_fold,ci_lo,ci_hi,p
+Hefei complete cases,ridge,age,184,0.387,0.393,0.006,0.006,-0.054,0.067,0.8370895947865712
+Hefei complete cases,ridge,demographics,184,0.424,0.435,0.011,0.01,-0.055,0.076,0.7509535459069144
+Hefei complete cases,xgboost,age,184,0.286,0.245,-0.041,-0.041,-0.167,0.086,0.5263817997025131
+Hefei complete cases,xgboost,demographics,184,0.436,0.338,-0.098,-0.098,-0.218,0.023,0.11017545292868981

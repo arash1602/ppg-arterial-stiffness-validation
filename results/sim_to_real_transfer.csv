@@ -1,0 +1,13 @@
+model,train,test,target,r,R2,MAE,r_vs_age
+ridge,PWDB (sim),MCD (real),age,-0.199,-18.416,44.79,
+ridge,PWDB (sim),MCD (real),predicted cfPWV vs rigidity,-0.197,,,0.229
+ridge,"MCD (real, CV)",MCD (real),age,0.658,0.432,4.95,
+ridge,"PWDB (sim, CV)",PWDB (sim),age,0.877,0.769,6.54,
+gboost,PWDB (sim),MCD (real),age,-0.047,-10.436,34.77,
+gboost,PWDB (sim),MCD (real),predicted cfPWV vs rigidity,-0.133,,,0.199
+gboost,"MCD (real, CV)",MCD (real),age,0.782,0.611,3.37,
+gboost,"PWDB (sim, CV)",PWDB (sim),age,0.994,0.988,0.84,
+MLP,PWDB (sim),MCD (real),age,-0.287,-27.903,55.44,
+MLP,PWDB (sim),MCD (real),predicted cfPWV vs rigidity,-0.204,,,0.21
+MLP,"MCD (real, CV)",MCD (real),age,0.792,0.626,3.61,
+MLP,"PWDB (sim, CV)",PWDB (sim),age,0.949,0.9,4.19,

@@ -1,0 +1,6 @@
+protocol,comparison,r,lo,hi,n
+oscillometric,pressure vs optical (Aurora),0.246,-0.065,0.559,529
+oscillometric,Aurora pressure vs PWDB radial pressure,-0.26,-0.486,-0.063,529
+oscillometric,Aurora optical vs PWDB radial PPG,-0.885,-0.929,-0.736,529
+oscillometric,Aurora pressure vs real finger PPG,0.93,0.794,0.972,529
+oscillometric,Aurora optical vs real finger PPG,0.159,-0.092,0.412,529

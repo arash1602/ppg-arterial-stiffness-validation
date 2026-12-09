@@ -1,0 +1,58 @@
+claim,value,status
+Q1 dR2 in silico ridge vs age,0.26,found
+  lower CI,0.24,found
+  upper CI,0.28,found
+Q1 dR2 in silico xgboost vs age,0.39,found
+  lower CI,0.36,found
+  upper CI,0.42,found
+Q1 dR2 in vivo ridge vs age,0.00,found
+  lower CI,-0.07,found
+  upper CI,0.07,found
+Q1 dR2 in vivo xgboost vs age,-0.02,found
+  lower CI,-0.15,found
+  upper CI,0.10,found
+Q1 dR2 in vivo ridge vs demographics,0.01,found
+  lower CI,-0.07,found
+  upper CI,0.08,found
+Q1 dR2 in vivo xgboost vs demographics,-0.04,found
+  lower CI,-0.13,found
+  upper CI,0.06,found
+refit bootstrap ridge vs age,-0.03,found
+  lower,-0.27,found
+  upper,0.07,found
+Li protocol demographics r,0.61,found
+Li protocol both r,0.61,found
+in-silico partial r ct,0.66,found
+in-silico partial r ctr,0.59,found
+in-silico partial r k,0.52,found
+finger-toe partial r in vivo,-0.31,found
+max upslope PWDB r,+0.47,found
+max upslope MCD-rPPG r (range -0.37 to -0.51 in text),-0.51,info
+max upslope PPG-BP r (range -0.37 to -0.51 in text),-0.39,info
+max upslope VitalDB r (range -0.37 to -0.51 in text),-0.37,info
+pooled OR,1.43,found
+  lower,1.12,found
+  upper,1.82,found
+  heterogeneity Q,0.19,found
+pooled SBP mmHg/SD,4.6,found
+  lower,3.0,found
+  upper,6.1,found
+BP-adjusted pooled OR before,1.41,found
+BP-adjusted pooled OR after,1.18,found
+  lower,0.88,found
+  upper,1.58,found
+Hefei age gap vs cfPWV,-0.15,found
+  lower,-0.39,found
+  upper,0.14,found
+audit pooled r access_radial,0.46,found
+audit pooled r access_digital,0.33,found
+audit pooled r embc_resnet18,0.43,found
+audit pooled r sivip_spec,0.30,found
+audit pooled r iet_cnn2d,0.16,found
+audit pooled r iet_vgg16,-0.29,found
+VGG-16 lower,-0.46,found
+VGG-16 upper,-0.09,found
+factorial within-age r range,0.987 to 0.994,info
+cross-cohort r min,0.16,found
+cross-cohort r max,0.60,found
+DR few-shot MCD 120,0.13,found

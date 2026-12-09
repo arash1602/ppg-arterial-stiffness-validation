@@ -1,0 +1,15 @@
+model,subset,n_rec,n_subj,stat,est,lo,hi,p_le0
+cnn_bilstm_attn,all,1199,600,r_E1,0.827,0.778,0.872,0.0
+cnn_bilstm_attn,all,1199,600,r_E2,-0.106,-0.195,-0.02,0.9945
+cnn_bilstm_attn,all,1199,600,r_E3,0.808,0.751,0.862,0.0
+cnn_bilstm_attn,all,1199,600,R2_E1,0.657,0.577,0.736,0.0
+cnn_bilstm_attn,all,1199,600,R2_E3,0.63,0.54,0.715,0.0
+cnn_bilstm_attn,all,1199,600,dR2_E3_E1,-0.028,-0.067,0.012,0.9125
+cnn_bilstm_attn,all,1199,600,dr_E3_E1,-0.018,-0.048,0.008,0.907
+cnn_bilstm_attn,age 25-75,100,50,r_E1,0.708,0.574,0.821,0.0
+cnn_bilstm_attn,age 25-75,100,50,r_E2,-0.258,-0.476,0.008,0.97
+cnn_bilstm_attn,age 25-75,100,50,r_E3,0.686,0.539,0.81,0.0
+cnn_bilstm_attn,age 25-75,100,50,R2_E1,-0.127,-0.841,0.314,0.72
+cnn_bilstm_attn,age 25-75,100,50,R2_E3,-0.168,-0.952,0.29,0.7635
+cnn_bilstm_attn,age 25-75,100,50,dR2_E3_E1,-0.041,-0.159,0.053,0.801
+cnn_bilstm_attn,age 25-75,100,50,dr_E3_E1,-0.022,-0.062,0.011,0.878

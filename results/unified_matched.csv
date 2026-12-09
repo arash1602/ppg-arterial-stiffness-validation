@@ -1,0 +1,33 @@
+screened,arm,learner,baseline,added,n,R2_base,R2_full,dR2_pooled,dR2_fold,ci_lo,ci_hi,p
+True,in silico,ridge,age,wrist morphology (5),4374,0.543,0.805,0.262,0.262,0.24,0.284,1.3944073342850457e-42
+True,in silico,ridge,age,finger-toe delay,4187,0.521,0.837,0.316,0.316,0.29,0.343,1.7940603477763843e-42
+True,in silico,ridge,none,morphology only,4374,,0.709,,,,,
+True,in vivo,ridge,age,wrist morphology (5),214,0.374,0.369,-0.005,-0.004,-0.073,0.065,0.8994584905534381
+True,in vivo,ridge,age,finger-toe delay,99,0.276,0.335,0.058,0.058,-0.026,0.142,0.17243434424678486
+True,in vivo,ridge,demographics,wrist morphology (5),214,0.416,0.42,0.004,0.005,-0.071,0.08,0.9055746137211746
+True,in vivo,ridge,demographics,finger-toe delay,99,0.319,0.382,0.063,0.063,-0.019,0.144,0.13085901637615718
+True,in vivo,ridge,none,morphology only,214,,0.099,,,,,
+True,in silico,xgboost,age,wrist morphology (5),4374,0.549,0.94,0.391,0.391,0.365,0.417,2.704573377911613e-51
+True,in silico,xgboost,age,finger-toe delay,4187,0.528,0.928,0.4,0.4,0.367,0.433,2.6812964748990036e-43
+True,in silico,xgboost,none,morphology only,4374,,0.924,,,,,
+True,in vivo,xgboost,age,wrist morphology (5),214,0.306,0.281,-0.024,-0.024,-0.146,0.099,0.7007922637796168
+True,in vivo,xgboost,age,finger-toe delay,99,-0.119,-0.151,-0.033,-0.034,-0.315,0.247,0.8104561800209336
+True,in vivo,xgboost,demographics,wrist morphology (5),214,0.402,0.364,-0.038,-0.038,-0.132,0.056,0.42513968297265287
+True,in vivo,xgboost,demographics,finger-toe delay,99,-0.037,0.191,0.228,0.229,0.007,0.451,0.04305750085091478
+True,in vivo,xgboost,none,morphology only,214,,0.005,,,,,
+False,in silico,ridge,age,wrist morphology (5),4374,0.543,0.727,0.184,0.184,0.155,0.213,9.905724051471925e-14
+False,in silico,ridge,age,finger-toe delay,4200,0.524,0.767,0.243,0.243,0.193,0.293,8.037247932333042e-11
+False,in silico,ridge,none,morphology only,4374,,0.652,,,,,
+False,in vivo,ridge,age,wrist morphology (5),214,0.373,0.37,-0.002,-0.003,-0.079,0.074,0.9437219485195679
+False,in vivo,ridge,age,finger-toe delay,106,0.337,0.427,0.09,0.089,0.008,0.17,0.03267807396587183
+False,in vivo,ridge,demographics,wrist morphology (5),214,0.414,0.411,-0.003,-0.004,-0.082,0.075,0.9254970190135948
+False,in vivo,ridge,demographics,finger-toe delay,106,0.405,0.467,0.062,0.061,-0.022,0.143,0.14268612888929155
+False,in vivo,ridge,none,morphology only,214,,0.015,,,,,
+False,in silico,xgboost,age,wrist morphology (5),4374,0.549,0.94,0.391,0.391,0.361,0.421,4.0906122231765358e-22
+False,in silico,xgboost,age,finger-toe delay,4200,0.531,0.934,0.403,0.403,0.373,0.433,2.304753243477786e-22
+False,in silico,xgboost,none,morphology only,4374,,0.924,,,,,
+False,in vivo,xgboost,age,wrist morphology (5),214,0.307,0.305,-0.003,-0.003,-0.157,0.152,0.9735065637504793
+False,in vivo,xgboost,age,finger-toe delay,106,0.109,0.116,0.007,0.008,-0.26,0.275,0.9537686351016104
+False,in vivo,xgboost,demographics,wrist morphology (5),214,0.394,0.384,-0.01,-0.01,-0.108,0.087,0.8317439368948826
+False,in vivo,xgboost,demographics,finger-toe delay,106,0.185,0.377,0.193,0.19,-0.014,0.393,0.06647292891211194
+False,in vivo,xgboost,none,morphology only,214,,0.045,,,,,
